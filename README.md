@@ -4,8 +4,10 @@
 
 ## 🚀 About Me
 
-🎓 Pre-Final Year B.Tech CSE Student  
+🎓 Final Year B.Tech CSE Student  
 💼 Data Engineer Intern @ Celebal Technologies  
+💼 Ex-Intern @ Vanshiv Technologies 
+💼 Trainee @ ServiceNow
 ☁️ Passionate about Data Engineering, Cloud Computing & AI  
 🌱 Currently learning Azure Databricks, Data Factory & Advanced SQL  
 🎯 Aspiring Data Engineer | Cloud Engineer
@@ -69,15 +71,9 @@
 - 🔹 SQL Optimization
 - 🔹 ServiceNow Development
 
----
-
-## 🌟 Featured Projects
-
-📌 Finance Dashboard  
-📌 AI-Powered News Recommendation System  
-📌 Petify - Modern Pet Care Website
 
 ---
+
 
 ## 🤝 Connect With Me
 
