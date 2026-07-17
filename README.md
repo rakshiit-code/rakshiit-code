@@ -6,11 +6,9 @@
 
 🎓 Final Year B.Tech CSE Student  
 💼 Data Engineer Intern @ Celebal Technologies  
-💼 Ex-Intern @ Vanshiv Technologies 
+💼 Ex-Intern @ Vanshiv Technologies  
 💼 Trainee @ ServiceNow
-☁️ Passionate about Data Engineering, Cloud Computing & AI  
-🌱 Currently learning Azure Databricks, Data Factory & Advanced SQL  
-🎯 Aspiring Data Engineer | Cloud Engineer
+
 
 ---
 
